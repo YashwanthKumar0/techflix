@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "SilentSignal",
+    "slug": "silentsignal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": { "backgroundColor": "#0A0A0A" },
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSMotionUsageDescription": "SilentSignal uses motion sensors to detect falls and emergencies.",
+        "NSMicrophoneUsageDescription": "SilentSignal listens for distress sounds. No audio is ever saved.",
+        "NSLocationWhenInUseUsageDescription": "SilentSignal shares your location with emergency contacts when an alert is sent."
+      }
+    },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#0A0A0A" },
+      "permissions": [
+        "RECORD_AUDIO",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "VIBRATE",
+        "INTERNET",
+        "RECEIVE_BOOT_COMPLETED"
+      ]
+    },
+    "plugins": ["expo-sensors", "expo-location", "expo-av", "expo-notifications"]
+  }
+}
